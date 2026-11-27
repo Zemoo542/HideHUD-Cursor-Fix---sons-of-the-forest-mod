@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "HideHUDCursorFix",
+  "name": "HideHUD Cursor Fix",
+  "author": "Zemo",
+  "version": "1.0.1",
+  "description": "Add-on for HideHUD by Andrey_PZ: keeps the inventory cursor visible while the rest of the HUD is hidden. Requires HideHUD.",
+  "gameVersion": "1.0.0",
+  "type": "Mod",
+  "url": ""
+}
